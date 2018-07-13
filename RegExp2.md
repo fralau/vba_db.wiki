@@ -1,7 +1,7 @@
 # A module for manipulating Regular Expressions
 There is indeed a standard library, but unfortunately it was written in the spirit of a system library: to be as general as possible... which is often the opposite as *user friendly*, since a user has a particular *use case*. That is why it needs a wrapper for daily use in vba.
 
-Hint: to develop your regular expression, you could use an online tool, e.g. : https://regex101.com/
+> Hint: to develop your regular expression, you could use an online tool, e.g. : https://regex101.com/
 
 # Dependencies
 
