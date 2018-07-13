@@ -3,22 +3,25 @@ There is indeed a standard library, but unfortunately it was written in the spir
 
 > Hint: to develop your regular expression, you could use an online tool, e.g. : https://regex101.com/
 
-# Dependencies
+## Dependencies
 
  * **Libraries**: Microsoft Scripting Runtime
 
-# Usage
+## Code
+   See the [module source](https://github.com/fralau/vba_db/blob/master/vba/RegExp2.bas).
 
-## Get the first match of a string
+## Usage
 
-### Signature
+### Get the first match of a string
+
+#### Signature
 Here is the signature:
 ```vba
 Function RegMatch(ByVal sourceString As String, Pattern As String, _
 Optional IgnoreCase = True, Optional Multiline = False) As String
 ```
 
-### Example
+#### Example
 ```vba
 a = RegMatch("Hello world", "world")
 Debug.Print a
@@ -30,22 +33,22 @@ Will return:
 world
 Hello
 ```
-## Replace a pattern
+### Replace a pattern
 
-### Signature
+#### Signature
 ```vba
 Function RegReplace(sourceString As String, Pattern As String, ReplaceVar As String, _
 Optional IgnoreCase = True, Optional GlobalReplace = True, Optional Multiline = False) As String
 ```
-## Get all matches
+### Get all matches
 
-### Signature
+#### Signature
 ```vba
 Function RegMatches(sourceString As String, Pattern As String, _
 Optional IgnoreCase = True, Optional Multiline = False) As MatchCollection
 ```
 
-### Example
+#### Example
 Here is an example from the source code:
 
 ```vba
