@@ -5,7 +5,7 @@ There is indeed a standard library, but unfortunately it was written in the spir
 
 ## Dependencies
 
- * **Libraries**: Microsoft Scripting Runtime
+ * **Libraries**: Microsoft VB Script Regular Expressions
 
 ## Code
    See the [module source](https://github.com/fralau/vba_db/blob/master/vba/RegExp2.bas).
