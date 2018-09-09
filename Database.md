@@ -26,7 +26,7 @@ If you use the last argument as a connection chain (starting with `DATABASE=`, `
 
 ## Quoting a variable
 
-If you want to quote the variables separately, you can use the `SQLQuote` function:
+If you want to quote the variables separately so as to get a litteral, you can use the `SQLQuote` function:
 
 ```vba
 ? SQLQuote("#1/9/2018#, SQL_ORACLE)
