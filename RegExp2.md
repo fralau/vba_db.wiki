@@ -47,8 +47,17 @@ Optional IgnoreCase = True, Optional GlobalReplace = True, Optional Multiline = 
 Function RegMatches(sourceString As String, Pattern As String, _
 Optional IgnoreCase = True, Optional Multiline = False) As MatchCollection
 ```
+#### Example 1
+The result is a collection, which is also indexed.
 
-#### Example
+In the Immediate window:
+```vba
+Debug.Print Regmatches("Hello world this is a wonderful.", "wo\w*")(1)
+wonderful
+```
+
+
+#### Example 2
 Here is an example from the source code:
 
 ```vba
