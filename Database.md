@@ -1,9 +1,21 @@
-# Introduction
+# Introduction: Change the Way You Program in MsAccess (Forever)
+> Bring the tools of modern languages to VBA: think of tables as collections
+of dictionaries.
+
 The Database module is used for simplify the production of SQL queries and
 the processing of results.
 
-It creates an abstraction level where a table or result of a query is an
-object (list of dictionaries) that can be easily consulted.
+It creates an abstraction level where:
+
+1. A table, or query result, is an **object** (**list of dictionaries**) that can be easily processed as a whole: no more of that ugly
+`Set rst = OpenRecordset(strSQL)`
+2. You will have **string interpolation tools** to write filters and queries in a simple and intuitive manner. No more of cryptic constructs such as
+`foo = " & 5 & " AND bar = '" & "hello"`
+3. Actually you will often not need to write **SQL queries** such as
+`SELECT` or `UPDATE` by hand anymore, because you will have
+some abstract functions that do it for you, safely and quickly.
+
+
 
 # Syntax Helpers
 
@@ -13,7 +25,10 @@ One of the annoyances of vba, is that its syntax is not well suited for creating
 ```vba
 strSQL = "SELECT * FROM mytable WHERE foo = " & 5 & " AND bar = '" & "hello" % "'"
 ```
-This is conducive to syntax errors, eyestrain and even combat fatigue. Unfortunately we will not have the secure argument-passing mechanisms that Python provides. But wouldn't it be great, if we could at least write something like:
+> **Ugh!** This is conducive to syntax errors, eyestrain and even combat fatigue. How did the creators of Visual Basic for Applications let us
+live for years with that monstrosity?
+
+Unfortunately we will not have the secure argument-passing mechanisms that Python provides. But wouldn't it be great, if we could at least write something like:
 
 ```python
 strSQL = "SELECT * FROM mytable WHERE foo = %s and bar = '%s'" % (5, 'hello')
@@ -83,7 +98,8 @@ Enter the **DBLookup** function:
 Function DBLookup(Domain As String, Optional Filter As String = "", Optional OrderBy As String = "", Optional Connect As String = "") as Collection
 ```
 
-It returns a Collection (list) of dictionaries.
+It returns the results of the SELECT query in the form of
+a Collection ("list") of dictionaries.
 
 
 Compared to the DLookup function, we no longer need the `expr` argument, since
@@ -105,7 +121,9 @@ In the example above, we will get three elements in the table:
 ```
 
 ### Using filters
-Using filters is simple, by writing the filter in SQL syntax, as a string e.g.:
+Using filters is simple, by writing the filter in SQL syntax, as a string.
+We will, for example, filter the `Item` table by the first letter of the
+name. This is done with the second argument of the DBLookup function:
 
 ```vba
 Dim Row
@@ -122,6 +140,10 @@ This will return:
 3            Ananas
 ```
 
+If you wanted to be explicit, you could write it as:
+`Set row = DBLookup("Item", filter:="Left(ItemName,1)='A'")`
+
+
 If you had the first letter in a variable, the usual way of vba of doing it
 is messy and frankly ugly:
 
@@ -129,8 +151,7 @@ is messy and frankly ugly:
 filter = "Left(ItemName,1)='" & A &"'"
 ```
 
-> **Ugh!** How did the creators of Visual Basic for Applications let us
-live for years with that monstrosity? Did they have a heart at all?
+> **Ugh**
 
 We can solve it with our little string interpolation function:
 
@@ -140,8 +161,13 @@ letter = "A"
 filter = Interp("Left(ItemName,1)=@1", letter)
 ```
 
-Pheew, better. Since `letter`is a string, the Interp function knows that
-it needs to be quoted.
+Pheew, better.
+
+> The Interp function knows that `letter` is a string and
+it needs to be quoted: `Left(ItemName,1)='A'`.
+That's good news, because you won't have to mess up again
+with quotes in strings.
+
 
 We can now write a decent routine:
 
