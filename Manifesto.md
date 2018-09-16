@@ -11,9 +11,9 @@ and it did not contain elementary safeties and did not enforce good practices.
 
 Ms Access has been far too powerful for the average level of knowledge
 of its users, and the result has been a *Far West* place: where
-only the toughest could survive for a long time, and those who did survived
+only the toughest could survive for a long time, and those who did survive
 formed an unruly groups with little regard to method or security. Ms Access has fuelled a resentment and even hatred among IT departments,
-against  "submarine projects".
+against **[shadow IT projects](https://www.webopedia.com/TERM/S/shadow-it.html)**.
 
 That's what
 happens when a software company does things half-way: remember Star Trek's
@@ -22,15 +22,19 @@ happens when a software company does things half-way: remember Star Trek's
 without taking the responsibility to ensure that it is applied correctly,
 will result in strife and social misery**.
 
-The result was **cultural contamination**, a cultural disaster.
+The result was **cultural contamination**, a cultural disaster in which
+a population is equipped with tools it cannot master, and is now
+turning thos tools as weapons against those who brought them
+in the first place.
 
-As a result of this,
-Microsoft had to continue to support Access, and even given
+As a result of this, Microsoft could abandon neither sides to its fate:
+it had to continue to support Access, and even given
 some occasional facelifts to it. It never tried to make it unleash its
 true potential; and never ported it to MacOs.
-There has been too much frowning and angry opposition.
+There has been too much frowning and angry opposition on the other side.
 
-Instead, it was left to vegetate as a semi-legal weapon for the underworld
+Instead, Access was left to vegetate as a semi-illegal weapon
+for the underworld
 and Microsoft never cared to enrich it with the
 professional extensions it deserved.
 
