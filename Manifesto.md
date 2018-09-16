@@ -2,7 +2,7 @@
 ## How Microsoft Violated the Prime Directive with Access
 **Microsoft Access** has acquired a considerable amount of **bad reputation**,
 among IT people. Much of it is not directly the fault of that software, but of
-a bold decision of its designers:
+a bold decision of its designers, back in 1992:
 Microsoft wanted to put it in the hands of non-IT people.
 
 This was a worthy goal, except that the tool soon became too technical
@@ -20,9 +20,9 @@ happens when a software company does things half-way: remember Star Trek's
 [Prime Directive](http://memory-alpha.wikia.com/wiki/Prime_Directive):
 **giving a powerful technology to a less-advanced culture
 without taking the responsibility to ensure that it is applied correctly,
-will result in social misery and strife**.
+will result in strife and social misery**.
 
-The result was **cultural contamination**. It was a cultural disaster.
+The result was **cultural contamination**, a cultural disaster.
 
 As a result of this,
 Microsoft had to continue to support Access, and even given
@@ -62,8 +62,7 @@ One of the best books (to my knowledge) ever written on the subject of Access
 was:
 *[Fixing Access Annoyances: Tame the Database Monster](https://www.amazon.com/Fixing-Access-Annoyances-Annoying-Favorite/dp/059600852X/ref=sr_1_1?ie=UTF8&qid=1537088546&sr=8-1&keywords=fixing+access+annoyances&dpID=51WH7mWUuGL&preST=_SX218_BO1,204,203,200_QL40_&dpSrc=srch)*, by Phil Mitchell
 & Evan Callahan... and it dates back to 2006. The title say everything
-about a benevolent tool that had turned into a [Frankenstein Monster or
-a Modern Prometheus](https://www.mtholyoke.edu/courses/rschwart/hist257s02/students/Becky/prometheus.html).
+about a benevolent tool that had turned into a [Frankenstein Monster or the gift of a Modern Prometheus](https://www.mtholyoke.edu/courses/rschwart/hist257s02/students/Becky/prometheus.html).
 
 
 ### VBA and its Archaic Constructs
@@ -185,15 +184,17 @@ Whether we like it or not, **Ms Access** (as well as Ms Excel)
 are still around us, **they are the most used apps used around
 (sorry LibreOffice)**
 and whether we like it or not, VBA is the language to pilot them.
-And no, introducing Javascript add-ons to Excel will *not* make
-the problem go away.
 
-> The marketing or development teams at Microsoft, out of the best reasons,
+> And no, introducing a [JavaScript API to Excel](https://docs.microsoft.com/en-us/javascript/office/overview/excel-add-ins-reference-overview?view=office-js) will *not* make
+the problem go away; you do not fix the engine of an old car by
+piggy-backing another engine. **Fix the the engine, period**.
+
+The marketing or development teams at Microsoft, out of the best reasons,
 will keep throwing the dust under the
 carpet and they will presumably not do anything about it.
 The Open Source community has to do it in their place.
 
-**The Open Sommunity should fix as many VBA problems as possible,
+> **The Open Sommunity should fix as many VBA problems as possible,
 once and for all.**
 
 There is recent movement in that direction as shown by
@@ -204,10 +205,11 @@ to that effort.
 Perhaps (*maybe*, as sometimes happens in those cases)
 Microsoft engineers might get piqued and start
 moving on their own to fix the environmental disaster that the company has
-unwittingly caused twenty years ago. But this may not be happening soon.
+unwittingly caused twenty-five years ago. But this may not be happening soon.
 
 So until that day, let us expect nothing from them, with the notable exception
-of graceful hosting  on the Github platform.
+of graceful hosting  on the Github platform. Let us turn Ms Access
+into the benevolent tool for the masses it was supposed to be.
 
 *Deus industriam iuvat[^1]*.
 
