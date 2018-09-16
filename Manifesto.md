@@ -23,50 +23,39 @@ without taking the responsibility to ensure that it is applied correctly,
 will result in strife and social misery**.
 
 The result was **cultural contamination**, a cultural disaster in which
-a population is equipped with tools it cannot master, and is now
-turning thos tools as weapons against those who brought them
+a population is equipped with tools it cannot master, and has turned
+turning those tools as weapons against those who brought them
 in the first place.
 
 As a result of this, Microsoft could abandon neither sides to its fate:
-it had to continue to support Access, and even given
-some occasional facelifts to it. It never tried to make it unleash its
-true potential; and never ported it to MacOs.
+it had to continue to support Access, and even give
+some occasional facelifts to it. On the other hand, it never tried
+to make it unleash its
+true potential; and it never ported it to MacOs.
 There has been too much frowning and angry opposition on the other side.
 
 Instead, Access was left to vegetate as a semi-illegal weapon
-for the underworld
+for the underworld,
 and Microsoft never cared to enrich it with the
 professional extensions it deserved.
 
 
 ## The Unwanted Effects of Prometheus' Gift
 
+Let us go a little more in the detail of how the office world was unprepared
+for Ms Access, back in 1992, and is still unprepared in 2018.
+
 ### Uncharted Territory
 Users of Access, and particularly VBA were mostly left on their own,
 in *uncharted territory*.
 
-> Did it occur to anyone that **relational algebra** is a very advanced
+> Did it occur to anyone that **[relational algebra](https://www.tutorialspoint.com/dbms/relational_algebra.htm)** is a very advanced
 mathematical theory? How do you hope that novices would get a immediate grasp
 of  normalization, identifiers, keys, foreign keys, etc.,
 without proper schooling? This is **way out in the stratosphere for your
 common office worker**!
 
 
-Back in the early 2000s, there was considerable effort to make VBA accessible,
-but let's face it, those who wrote tutorials were faced with a horrible task.
-
-Of those who did a magnificent work in that field, lets quote:
-
-- [C Pearson, with its impressive list of how-tos](http://www.cpearson.com/Excel/Topic.aspx).
-- [Ron de Bruin, who also provides solutions for MacOS](https://www.rondebruin.nl/index.htm)
-
-These were used for Excel, but many were applicable to Access as well.
-
-One of the best books (to my knowledge) ever written on the subject of Access
-was:
-*[Fixing Access Annoyances: Tame the Database Monster](https://www.amazon.com/Fixing-Access-Annoyances-Annoying-Favorite/dp/059600852X/ref=sr_1_1?ie=UTF8&qid=1537088546&sr=8-1&keywords=fixing+access+annoyances&dpID=51WH7mWUuGL&preST=_SX218_BO1,204,203,200_QL40_&dpSrc=srch)*, by Phil Mitchell
-& Evan Callahan... and it dates back to 2006. The title say everything
-about a benevolent tool that had turned into a [Frankenstein Monster or the gift of a Modern Prometheus](https://www.mtholyoke.edu/courses/rschwart/hist257s02/students/Becky/prometheus.html).
 
 
 ### VBA and its Archaic Constructs
@@ -109,16 +98,49 @@ And passing arbitrary human constructs as the Will of the Gods is blasphemy.
 It is a pity that the designers of VBA did not care to expand it a little,
 to give it a decent **list** type. Did we really have live forever with this painfully clumsy Array type, as well as this Collection type that went some of the way, but not quite?
 
-"Sadism" seems appropriate, considering that Access (and vba) were *supposed*
+
+Perhaps it is because Microsoft were fully
+aware of Access' potentiel that they voluntarily sacrificed it in order to
+develop other tools or platform, notably VB.net and languages like C#, which were meant for traditional development (even though VBA and Access would not
+have threatened them).
+
+They left Access (and to a large degree Excel) **booby-trapped** left and right.
+
+Even if it was done out of prudence or wariness, "sadism" seems appropriate,
+considering that Access (and VBA) were *supposed*
 to be accessible to non-professional programmers, who could not know better:
-why giving a "toy" to people with which they were going to hurt themselves?
-
-I can almost picture some professional software engineers,
-watching an inexpert programmer trying to get a SELECT query to work,
-with the same smug sneer of the drug pusher who watches an eager teenager
-getting his first fix.
+why giving them a "toy" to people with which they were going to hurt themselves
+and hurt others?
 
 
+I cannot help picturing a few professional software engineers,
+watching an inexpert programmer trying to get a SELECT query to work with
+ADODB, with the same smug sneer of the drug pusher who watches an eager teenager
+getting his first fix: "good luck, kid".
+
+
+### Efforts at Education
+
+Back in the early 2000s, there was considerable effort to make VBA accessible,
+but let's face it, those who wrote tutorials were faced with a horrible task.
+
+Of those who did a magnificent work in that field over the years, lets quote:
+
+- [C Pearson, with its impressive list of how-tos](http://www.cpearson.com/Excel/Topic.aspx).
+- [Ron de Bruin, who also provides solutions for MacOS](https://www.rondebruin.nl/index.htm)
+
+These were used for Excel, but many were applicable to Access as well.
+
+One of the best books (to my knowledge) ever written on the subject of Access
+was:
+*[Fixing Access Annoyances: Tame the Database Monster](https://www.amazon.com/Fixing-Access-Annoyances-Annoying-Favorite/dp/059600852X/ref=sr_1_1?ie=UTF8&qid=1537088546&sr=8-1&keywords=fixing+access+annoyances&dpID=51WH7mWUuGL&preST=_SX218_BO1,204,203,200_QL40_&dpSrc=srch)*, by Phil Mitchell
+& Evan Callahan... and it dates back to 2006.
+
+The title say everything
+about a benevolent tool that had turned into a [Frankenstein Monster or the gift of a Modern Prometheus](https://www.mtholyoke.edu/courses/rschwart/hist257s02/students/Becky/prometheus.html).
+
+Their level of difficulty is inordinately high, because they aim to fix
+implementation issues that Microsoft never bothered to fix.
 
 ## Could Microsoft Have Done Better with Access?
 Yes. Access was not at fault as a tool, no more than than the fire
@@ -131,18 +153,23 @@ a "less-advanced" culture (office staff inexperts in information technology),
 but that would have required a special care
 in accompanying the process:
 
-Microsoft Access should have belonged, really, in the professional segment as
+1. Microsoft Access should have belonged, really, in the professional segment as
 an entry-level Rapid Application Development environment, and novices
 should have been introduced with it with *care*, as part of an education
 movement for office workers.
 
-The tool should have embedded pointers "do this and not that",
+1. The awful "annoyances" should be fixed, so that novice programmers could focus on learning their trade, instead of painfully finding workarounds and
+failing most of the time.
+
+1. The tool should have embedded pointers "do this and not that",
 as well as safeties.
 
-Perhaps it is because they were fully
-aware of its potential, and they voluntarily sacrificed it in order to develop
-other tools or platform, notably VB.net. Yet Access would not have endangered
-VB.net and its languages like C#, which were meant for traditional development.
+This is 2018. It is abnormal that the scripting language of two popular products, Excel and Access,
+has been left to rot, and with messy ecosystems (particularly Excel on MacOS).
+
+> And no, introducing a [JavaScript API to Excel](https://docs.microsoft.com/en-us/javascript/office/overview/excel-add-ins-reference-overview?view=office-js) will *not* make
+the problem go away; you do not fix the engine of an old car by
+piggy-backing another engine on top of it. **Fix the the engine, period**.
 
 > Instead of being the tool of desperados, VBA could have been a worthy scripting language of the family of Php, Javascript or Python, *capisce*?
 
@@ -151,7 +178,10 @@ but it could have been worthy and respectable, nevertheless.
 And one that would have paved the road for new professional programmers,
 like BASIC had in the past.
 
-Instead, it has left quite a a trail of devastation.
+Instead, it has left quite a a trail of devastation in the corporate world.
+
+
+
 
 ## The way forward: Community takes over from Microsoft
 
@@ -189,9 +219,7 @@ are still around us, **they are the most used apps used around
 (sorry LibreOffice)**
 and whether we like it or not, VBA is the language to pilot them.
 
-> And no, introducing a [JavaScript API to Excel](https://docs.microsoft.com/en-us/javascript/office/overview/excel-add-ins-reference-overview?view=office-js) will *not* make
-the problem go away; you do not fix the engine of an old car by
-piggy-backing another engine. **Fix the the engine, period**.
+
 
 The marketing or development teams at Microsoft, out of the best reasons,
 will keep throwing the dust under the
