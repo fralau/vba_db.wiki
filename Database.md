@@ -14,6 +14,7 @@ It creates an abstraction level where:
 3. Actually you will often not need to write **SQL queries** such as
 `SELECT` or `UPDATE` by hand anymore, because you will have
 some abstract functions that do it for you, safely and quickly.
+4. You can treat a remote database -- Oracle, Mysql, etc. -- with the same ease as a local database. Special things like date literals in a query will be automatically converted.
 
 
 
